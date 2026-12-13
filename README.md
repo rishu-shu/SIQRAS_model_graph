@@ -80,7 +80,7 @@ $$
 
 Explore the interactive model directly in your browser:
 
-[SIQRAS Interactive Model Graph](https://rishu-shu.github.io/SIQRAS_model_graph/)
+[SIQRAS Interactive Model Graph](https://rishu-shu.github.io/SIQRAS_model_graph/graph_simulation.html)
 
 ### Local Python Script Features
 
@@ -110,14 +110,15 @@ pip install numpy matplotlib
    cd SIQRAS-model
    ```
 
-2. Run the Python script (replace `siqras_simulation.py` with your actual filename):
+2. Run the Python script:
 
    ```
-   python siqras_simulation.py
+   python graph.py
    ```
 
 ## Repository Contents
 
-* **`siqras_simulation.py`** — Interactive Python simulation script using `NumPy` and `Matplotlib` widgets.
+* **`graph.py`** — Interactive Python script using `NumPy` and `Matplotlib` widgets.
+* **`graph_simulation.py`** — Interactive HTML script for viewing graph on browser.
 * **`pdf exib (1).pdf`** — Full project report containing derivations, Jacobian linearization, stability proofs, and code breakdowns.
 * **`README.md`** — Project overview and documentation.
